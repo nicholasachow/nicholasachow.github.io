@@ -10,6 +10,7 @@ share-description: "Essays on AI, investing, tennis, and craft by Nicholas Chow.
 
 ### Start here
 
+- [Surely You're Joking, Mr. Claude](/jesterbench/) — A novel humor benchmark built from a LeBron-focused cartoon, plus a version of the test you can take yourself
 - [How to go to China](https://nicholasachow.substack.com/p/how-to-go-to-china) — Notes on competition, scaling laws, food, convenience, and more
 - [Opinions on business school at Stanford](https://nicholasachow.substack.com/p/opinions-on-business-school-at-stanford) — What I wish I knew before my first year at the GSB
 - [The purgatory of endless possibility](https://nicholasachow.substack.com/p/the-purgatory-of-endless-possibility) — Let's explore the unique existential dread of graduation together
